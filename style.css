@@ -1,0 +1,76 @@
+:root {
+    --bg-color: #E5E7EB;
+    --font: 'Montserrat', sans-serif;
+}   
+
+* {
+    outline: px solid red;
+
+}
+
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+.image {
+    background-image: url(https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    width: 40vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main {
+    height:100vh;
+    display:flex;
+    flex-direction: column;
+    width: 60vw;
+}
+
+.text{
+    background-color: var(--bg-color);
+    height: 40vh;
+}
+
+.form {
+    height: 40vh;
+    display: flex;
+    background-color: white;
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0.418);
+    position: relative;
+    z-index: 2;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 8px;
+}
+
+.create{
+    background-color: var(--bg-color);
+    height: 27vh;
+}
+
+div.firstrow, div.secondrow, div.thirdrow {
+    width: 30vw;
+    margin-right: 20vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+form{ 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.header {
+    font-size: 22px;
+    margin-left: 2vw;
+    color: #141313;
+    font-family: var(--font);
+}
